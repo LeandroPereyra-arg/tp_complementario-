@@ -1,9 +1,11 @@
 # TP Complementario: Modelos de Ciclo de Vida del Software
 
-**Modelos y Sistemas II** · Docente: Gareis Pablo · Curso: 7°3
+**Modelos y Sistemas II** · Docente: Gareis Pablo · Curso: 7°3 · Alumno: Leandro Enrique Pereyra
 
 - 📄 [TP_Ciclo_de_Vida.md](TP_Ciclo_de_Vida.md): resolución completa (se puede leer directamente en GitHub).
-- 🖨️ [TP_Ciclo_de_Vida.pdf](TP_Ciclo_de_Vida.pdf): versión lista para imprimir o entregar.
+- 📝 [TP_Ciclo_de_Vida.docx](TP_Ciclo_de_Vida.docx): documento Word con el formato de la cátedra (A4, márgenes 2,5 cm, marca de agua).
+- 🖨️ [TP_Ciclo_de_Vida.pdf](TP_Ciclo_de_Vida.pdf): el mismo documento en PDF.
+- ⚙️ [formato/](formato/): configuración del formato de entrega para reutilizar en próximas actividades.
 - 🖼️ [img/](img/): representaciones gráficas de cada modelo (SVG).
 
 | Situación | Sistema | Modelo |

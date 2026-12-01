@@ -5,8 +5,8 @@
 | **Materia** | Modelos y Sistemas II |
 | **Docente** | Gareis Pablo |
 | **Curso** | 7°3 |
-| **Alumno/a** | ______________________ |
-| **Fecha** | ______________________ |
+| **Alumno** | Leandro Enrique Pereyra |
+| **Fecha de entrega** | 3 de diciembre de 2026 |
 
 ## Índice
 
