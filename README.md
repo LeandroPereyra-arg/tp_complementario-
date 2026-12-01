@@ -7,6 +7,7 @@
 - 🖨️ [TP_Ciclo_de_Vida.pdf](TP_Ciclo_de_Vida.pdf): el mismo documento en PDF.
 - ⚙️ [formato/](formato/): configuración del formato de entrega para reutilizar en próximas actividades.
 - 🖼️ [img/](img/): representaciones gráficas de cada modelo (SVG).
+- ✏️ [img/TP_Ciclo_de_Vida.drawio](img/TP_Ciclo_de_Vida.drawio): los 5 diagramas editables en draw.io (una pestaña por situación). Se abre en https://app.diagrams.net con *Archivo → Abrir desde → Dispositivo*.
 
 | Situación | Sistema | Modelo |
 |---|---|---|

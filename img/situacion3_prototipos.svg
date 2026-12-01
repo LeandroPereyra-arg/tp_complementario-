@@ -15,7 +15,7 @@
 <path d="M635,272.0 L312.5,272.0 L312.5,146" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrG)"/>
 <text x="420" y="264.0" text-anchor="middle" font-size="12" font-weight="400" fill="#495057"><tspan x="420" dy="0">Se repite el ciclo hasta que los usuarios aprueban</tspan></text>
 <rect x="845" y="65" width="170" height="150" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="930.0" y="129.355" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="930.0" dy="0">Desarrollo del</tspan><tspan x="930.0" dy="16.875">sistema definitivo</tspan></text><text x="930.0" y="162.825" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#868e96">PENDIENTE</text>
-<text x="930" y="182" text-anchor="middle" font-size="10.5" font-weight="400" fill="#495057"><tspan x="930" dy="0">diseño · codificación</tspan><tspan x="930" dy="13">pruebas · implantación</tspan><tspan x="930" dy="13">mantenimiento</tspan></text>
+<text x="930" y="182" text-anchor="middle" font-size="10.5" font-weight="400" fill="#495057"><tspan x="930" dy="0">diseño · programación</tspan><tspan x="930" dy="13">pruebas · implementación</tspan><tspan x="930" dy="13">mantenimiento</tspan></text>
 <path d="M810,107.0 L843,107.0" fill="none" stroke="#868e96" stroke-width="2" marker-end="url(#arrG)"/>
 <text x="828" y="99.0" text-anchor="middle" font-size="12" font-weight="700" fill="#495057"><tspan x="828" dy="0">Sí</tspan></text>
 <text x="20" y="350" text-anchor="start" font-size="13" font-weight="400" fill="#495057"><tspan x="20" dy="0">Prototipo desechable: simula la navegación entre pantallas, sin base de datos ni funcionalidades definitivas.</tspan></text>

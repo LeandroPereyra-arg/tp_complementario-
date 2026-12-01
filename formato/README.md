@@ -17,7 +17,8 @@ Fuente usada: Arial. Las tablas usan 11 pt con interlineado sencillo para que no
 ## Cómo regenerar el Word
 
 ```bash
-python3 gen_svgs.py ../img                    # diagramas (solo para este TP)
+python3 gen_svgs.py ../img                    # diagramas en SVG (solo para este TP)
+python3 gen_drawio.py ../img/TP_Ciclo_de_Vida.drawio   # los mismos diagramas, editables en draw.io
 node build_docx.js ../TP_Ciclo_de_Vida.md <carpeta-con-pngs-y-recursos> ../TP_Ciclo_de_Vida.docx [pages.json]
 ```
 

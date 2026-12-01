@@ -78,30 +78,31 @@ def save(name, parts):
 
 
 # ---------------------------------------------------------------- 1. Cascada
-W, H = 920, 540
+W, H = 940, 600
 p = head(W, H, "Situación 1 – Modelo en Cascada (Sistema de gestión veterinaria)")
 etapas = [
-    (["Análisis y especificación", "de requerimientos"], "fin"),
-    (["Diseño del sistema"], "act"),
-    (["Codificación"], "pen"),
-    (["Pruebas"], "pen"),
-    (["Implantación"], "pen"),
-    (["Mantenimiento"], "pen"),
+    (["1. Planificación"], "fin"),
+    (["2. Análisis de Requisitos"], "fin"),
+    (["3. Diseño del Software"], "act"),
+    (["4. Desarrollo o Programación"], "pen"),
+    (["5. Pruebas"], "pen"),
+    (["6. Implementación"], "pen"),
+    (["7. Mantenimiento"], "pen"),
 ]
-bw, bh = 230, 60
+bw, bh, dy = 250, 56, 66
 for i, (lines, st) in enumerate(etapas):
-    x, y = 30 + i * 120, 55 + i * 72
+    x, y = 30 + i * 105, 55 + i * dy
     p.append(box(x, y, bw, bh, lines, st))
     if i < len(etapas) - 1:
-        p.append(line([(x + bw, y + bh / 2), (x + bw + 45, y + bh / 2), (x + bw + 45, y + 72 - 2)], grey=etapas[i + 1][1] == "pen"))
-p.append(text_lines(40, 470, ["Cada etapa comienza cuando la anterior finaliza y es aprobada.",
+        p.append(line([(x + bw, y + bh / 2), (x + bw + 40, y + bh / 2), (x + bw + 40, y + dy - 2)], grey=etapas[i + 1][1] == "pen"))
+p.append(text_lines(40, 530, ["Cada etapa comienza cuando la anterior finaliza y es aprobada.",
                               "Requerimientos congelados  ·  Entrega única del sistema completo en 6 meses."],
                     size=13, weight="400", color="#495057", anchor="start"))
-p.append(legend(40, 505))
+p.append(legend(40, 565))
 save("situacion1_cascada.svg", p)
 
 # ------------------------------------------------------------ 2. Incremental
-cols = ["Análisis", "Diseño", "Codificación", "Pruebas", ["Implementación", "(entrega)"]]
+cols = ["Análisis", "Diseño", "Programación", "Pruebas", ["Implementación", "(entrega)"]]
 rows = [
     ("Incremento 1", "Registro de usuarios", ["fin"] * 5),
     ("Incremento 2", "Catálogo de productos", ["fin"] * 5),
@@ -158,7 +159,7 @@ p.append(text_lines(420, ry + bh / 2 - 8, ["Se repite el ciclo hasta que los usu
 # Sistema definitivo
 fx = 845
 p.append(box(fx, y0 - 5, 170, 150, ["Desarrollo del", "sistema definitivo"], "pen", size=13.5))
-p.append(text_lines(fx + 85, y0 + 112, ["diseño · codificación", "pruebas · implantación", "mantenimiento"], size=10.5, weight="400", color="#495057", lh=13))
+p.append(text_lines(fx + 85, y0 + 112, ["diseño · programación", "pruebas · implementación", "mantenimiento"], size=10.5, weight="400", color="#495057", lh=13))
 p.append(line([(635 + bw, y0 + bh / 2), (fx - 2, y0 + bh / 2)], grey=True))
 p.append(text_lines(828, y0 + bh / 2 - 8, ["Sí"], size=12, weight="700", color="#495057"))
 p.append(text_lines(20, 350, ["Prototipo desechable: simula la navegación entre pantallas, sin base de datos ni funcionalidades definitivas."],
@@ -228,15 +229,15 @@ save("situacion4_espiral.svg", p)
 
 # ----------------------------------------------------------------- 5. Scrum
 W, H = 1090, 530
-p = head(W, H, "Situación 5 – Metodología Ágil: Scrum (Sistema de gestión educativa)")
+p = head(W, H, "Situación 5 – Modelo Ágil: Scrum (Sistema de gestión educativa)")
 bw, bh, y0 = 150, 78, 105
 xs = [20 + i * (bw + 27) for i in range(6)]
 cyc = [
-    (["Product", "Backlog"], "fin"),
-    (["Sprint", "Planning"], "fin"),
+    (["Backlog del", "producto"], "fin"),
+    (["Planificación", "del Sprint"], "fin"),
     (["Desarrollo", "del Sprint"], "act"),
-    (["Sprint", "Review"], "pen"),
-    (["Sprint", "Retrospective"], "pen"),
+    (["Revisión", "del Sprint"], "pen"),
+    (["Retrospectiva", "del Sprint"], "pen"),
     (["Incremento", "entregado"], "pen"),
 ]
 for i, (lines, st) in enumerate(cyc):
@@ -257,7 +258,7 @@ p.append(text_lines((xs[0] + xs[5] + bw) / 2, yr - 8, ["Los directivos revisan, 
 mods = [("Autenticación", "fin"), ("Gestión de", "fin", "estudiantes"), ("Gestión de", "fin", "docentes"),
         ("Asistencias", "act"), ("Calificaciones", "pen"), ("Horarios", "pen"), ("Comunicaciones", "pen", "institucionales")]
 mw, mh, mg, my0 = 136, 66, 14, 345
-p.append(text_lines(20, my0 - 52, ["Avance del Product Backlog (módulos)"], size=15, weight="700", anchor="start"))
+p.append(text_lines(20, my0 - 52, ["Avance del Backlog del producto (módulos)"], size=15, weight="700", anchor="start"))
 for i, m in enumerate(mods):
     x = 20 + i * (mw + mg)
     lines = [m[0]] + ([m[2]] if len(m) > 2 else [])

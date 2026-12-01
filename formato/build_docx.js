@@ -50,6 +50,7 @@ function colWidths(n, header) {
   if (n === 2 && h[0] === "ventajas") pct = [50, 50];
   else if (n === 2) pct = [31, 69];
   else if (n === 5) pct = [7, 17, 19, 24, 33];
+  else if (n === 3) pct = [27, 61, 12];
   else pct = Array(n).fill(100 / n);
   const w = pct.map((p) => Math.floor((CONTENT_W * p) / 100));
   w[w.length - 1] += CONTENT_W - w.reduce((a, b) => a + b, 0);
@@ -204,6 +205,7 @@ const toc = [
 const intro = [
   new Paragraph({ heading: HeadingLevel.HEADING_1, pageBreakBefore: true, children: [new TextRun("Introducción")] }),
   body("El presente trabajo analiza cinco situaciones problemáticas correspondientes a distintos sistemas informáticos. Para cada una se selecciona el modelo de Ciclo de Vida del Software más adecuado, se justifica la elección, se identifica la etapa en la que se encuentra el proyecto, se describen las etapas desarrolladas y pendientes, se mencionan las ventajas y desventajas del modelo y se incluye su representación gráfica."),
+  body("El análisis toma como base el material de la cátedra, en especial la Clase N.º 1 (El Ciclo de Vida del Software): sus etapas (Planificación, Análisis de Requisitos, Diseño del Software, Desarrollo o Programación, Pruebas, Implementación y Mantenimiento), los tipos de mantenimiento y las características, ventajas y desventajas de cada modelo. Antes de las situaciones se incluye un marco teórico que resume esos conceptos."),
   body("Al final del documento se presenta un cuadro comparativo que resume el modelo elegido, la etapa actual y el factor decisivo de cada situación."),
   new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun("Referencias de los gráficos")] }),
   body("En todas las representaciones gráficas se utiliza el mismo código de colores:"),

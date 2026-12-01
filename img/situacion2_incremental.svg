@@ -8,7 +8,7 @@
 <path d="M339,95.0 L347,95.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="347" y="70" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="409.0" y="99.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="409.0" dy="0">Diseño</tspan></text>
 <path d="M471,95.0 L479,95.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="479" y="70" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="541.0" y="99.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="541.0" dy="0">Codificación</tspan></text>
+<rect x="479" y="70" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="541.0" y="99.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="541.0" dy="0">Programación</tspan></text>
 <path d="M603,95.0 L611,95.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="611" y="70" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="673.0" y="99.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="673.0" dy="0">Pruebas</tspan></text>
 <path d="M735,95.0 L743,95.0" stroke="#adb5bd" stroke-width="2"/>
@@ -19,7 +19,7 @@
 <path d="M373,163.0 L381,163.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="381" y="138" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="443.0" y="167.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="443.0" dy="0">Diseño</tspan></text>
 <path d="M505,163.0 L513,163.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="513" y="138" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="575.0" y="167.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="575.0" dy="0">Codificación</tspan></text>
+<rect x="513" y="138" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="575.0" y="167.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="575.0" dy="0">Programación</tspan></text>
 <path d="M637,163.0 L645,163.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="645" y="138" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="707.0" y="167.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="707.0" dy="0">Pruebas</tspan></text>
 <path d="M769,163.0 L777,163.0" stroke="#adb5bd" stroke-width="2"/>
@@ -30,7 +30,7 @@
 <path d="M407,231.0 L415,231.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="415" y="206" width="124" height="50" rx="9" fill="#d4edda" stroke="#2e7d32" stroke-width="2"/><text x="477.0" y="235.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="477.0" dy="0">Diseño</tspan></text>
 <path d="M539,231.0 L547,231.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="547" y="206" width="124" height="50" rx="9" fill="#ffe0b2" stroke="#e65100" stroke-width="4"/><text x="609.0" y="228.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="609.0" dy="0">Codificación</tspan></text><text x="609.0" y="245.58999999999997" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#e65100">ETAPA ACTUAL</text>
+<rect x="547" y="206" width="124" height="50" rx="9" fill="#ffe0b2" stroke="#e65100" stroke-width="4"/><text x="609.0" y="228.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="609.0" dy="0">Programación</tspan></text><text x="609.0" y="245.58999999999997" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#e65100">ETAPA ACTUAL</text>
 <path d="M671,231.0 L679,231.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="679" y="206" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="741.0" y="235.58999999999997" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="741.0" dy="0">Pruebas</tspan></text>
 <path d="M803,231.0 L811,231.0" stroke="#adb5bd" stroke-width="2"/>
@@ -41,7 +41,7 @@
 <path d="M441,299.0 L449,299.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="449" y="274" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="511.0" y="303.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="511.0" dy="0">Diseño</tspan></text>
 <path d="M573,299.0 L581,299.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="581" y="274" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="643.0" y="303.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="643.0" dy="0">Codificación</tspan></text>
+<rect x="581" y="274" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="643.0" y="303.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="643.0" dy="0">Programación</tspan></text>
 <path d="M705,299.0 L713,299.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="713" y="274" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="775.0" y="303.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="775.0" dy="0">Pruebas</tspan></text>
 <path d="M837,299.0 L845,299.0" stroke="#adb5bd" stroke-width="2"/>
@@ -52,7 +52,7 @@
 <path d="M475,367.0 L483,367.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="483" y="342" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="545.0" y="371.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="545.0" dy="0">Diseño</tspan></text>
 <path d="M607,367.0 L615,367.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="615" y="342" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="677.0" y="371.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="677.0" dy="0">Codificación</tspan></text>
+<rect x="615" y="342" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="677.0" y="371.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="677.0" dy="0">Programación</tspan></text>
 <path d="M739,367.0 L747,367.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="747" y="342" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="809.0" y="371.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="809.0" dy="0">Pruebas</tspan></text>
 <path d="M871,367.0 L879,367.0" stroke="#adb5bd" stroke-width="2"/>
@@ -63,7 +63,7 @@
 <path d="M509,435.0 L517,435.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="517" y="410" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="579.0" y="439.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="579.0" dy="0">Diseño</tspan></text>
 <path d="M641,435.0 L649,435.0" stroke="#adb5bd" stroke-width="2"/>
-<rect x="649" y="410" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="711.0" y="439.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="711.0" dy="0">Codificación</tspan></text>
+<rect x="649" y="410" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="711.0" y="439.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="711.0" dy="0">Programación</tspan></text>
 <path d="M773,435.0 L781,435.0" stroke="#adb5bd" stroke-width="2"/>
 <rect x="781" y="410" width="124" height="50" rx="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/><text x="843.0" y="439.59" text-anchor="middle" font-size="13.5" font-weight="600" fill="#212529"><tspan x="843.0" dy="0">Pruebas</tspan></text>
 <path d="M905,435.0 L913,435.0" stroke="#adb5bd" stroke-width="2"/>
