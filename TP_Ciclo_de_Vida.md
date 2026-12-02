@@ -17,7 +17,6 @@
 5. [Situación N.º 4: Sistema de gestión hospitalaria (Modelo en Espiral)](#situación-4-sistema-de-gestión-hospitalaria)
 6. [Situación N.º 5: Sistema de gestión educativa (Modelo Ágil: Scrum)](#situación-5-sistema-de-gestión-educativa)
 7. [Cuadro comparativo final](#cuadro-comparativo-final)
-8. [Bibliografía](#bibliografía)
 
 > **Referencias de los gráficos:** en todas las representaciones gráficas se usa el mismo código de colores:
 > 🟩 **verde**: etapa finalizada · 🟧 **naranja**: etapa actual · ⬜ **gris punteado**: etapa pendiente.
@@ -352,16 +351,3 @@ El enunciado coincide con los principios del **Manifiesto Ágil (2001)** vistos 
 | 3 | App de transporte público | **Prototipos** (desechable) | Evaluación del prototipo por usuarios | Requisitos e interfaz sin definir; versión experimental sin base de datos. |
 | 4 | Gestión hospitalaria | **Espiral** | Vuelta 1, cuadrante 2: análisis de riesgos | Sistema crítico; ciclos con planificación, riesgos, desarrollo y validación. |
 | 5 | Gestión educativa | **Ágil (Scrum)** | Desarrollo del Sprint (módulo de asistencias) | Requisitos cambiantes, sprints de 2 semanas y revisión del cliente en cada entrega. |
-
----
-
-## Bibliografía
-
-- Gareis, P. (2026). *Modelos y Sistemas. El Ciclo de Vida del Software* (Clase N.º 1). E.E.S. Técnica N.º 1 "Esteban Echeverría", 7°3.
-- Gareis, P. (2026). *Modelos y Sistemas II. Caso de Uso* y *Diagrama de Entidad Relación (DER)* (material de cátedra). E.E.S. Técnica N.º 1 "Esteban Echeverría".
-- Pressman, R. S. (2010). *Ingeniería del software: un enfoque práctico* (7.ª ed.). México: McGraw-Hill.
-- Sommerville, I. (2011). *Ingeniería de software* (9.ª ed.). México: Pearson Educación.
-- Boehm, B. W. (1988). A Spiral Model of Software Development and Enhancement. *Computer*, 21(5), 61-72. IEEE.
-- Royce, W. W. (1970). Managing the Development of Large Software Systems. *Proceedings of IEEE WESCON*, 1-9.
-- Beck, K. y otros (2001). *Manifiesto por el Desarrollo Ágil de Software*. Disponible en https://agilemanifesto.org/iso/es/manifesto.html
-- Schwaber, K. y Sutherland, J. (2020). *La Guía de Scrum*. Disponible en https://scrumguides.org
