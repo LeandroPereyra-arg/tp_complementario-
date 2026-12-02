@@ -357,7 +357,6 @@ El enunciado coincide con los principios del **Manifiesto Ágil (2001)** vistos 
 
 ## Bibliografía
 
-- **YO UTILICE IA PROFE.** Claude (Anthropic), asistente de inteligencia artificial, utilizado como apoyo para elaborar este trabajo práctico (redacción, organización de la información y diagramas). Diciembre de 2026.
 - Gareis, P. (2026). *Modelos y Sistemas. El Ciclo de Vida del Software* (Clase N.º 1). E.E.S. Técnica N.º 1 "Esteban Echeverría", 7°3.
 - Gareis, P. (2026). *Modelos y Sistemas II. Caso de Uso* y *Diagrama de Entidad Relación (DER)* (material de cátedra). E.E.S. Técnica N.º 1 "Esteban Echeverría".
 - Pressman, R. S. (2010). *Ingeniería del software: un enfoque práctico* (7.ª ed.). México: McGraw-Hill.
